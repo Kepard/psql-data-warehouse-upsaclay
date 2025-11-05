@@ -1,0 +1,20 @@
+# Fichiers de données générés
+*.csv
+
+# Fichiers de cache Python
+__pycache__/
+*.pyc
+
+# Dossiers d'environnement virtuel Python
+.venv/
+virtual/
+virtualenv/
+env/
+
+# Fichiers de configuration de l'éditeur
+.idea/
+.vscode/
+
+# Fichiers spécifiques au projet à ignorer
+tools.yaml
+GEMINI.md
